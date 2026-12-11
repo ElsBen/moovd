@@ -1,5 +1,6 @@
 use dioxus::prelude::*;
 static CSS: Asset = asset!("../assets/main.css");
+static ICON: Asset = asset!("../assets/image.png");
 
 // #[component]
 fn main() {
@@ -21,6 +22,9 @@ fn app() -> Element {
             class: "right-header",
             p {
                 "Anderer Inhalt"
+            },
+            img {
+                src: ICON
             }
         }
     }

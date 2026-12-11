@@ -21,7 +21,9 @@
 }
 
 html {
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
 }
 
 body {
@@ -30,12 +32,13 @@ body {
 }
 
 .header-container {
+  height: 80px;
   display: flex;
 
   div {
     color: var(--text-primary);
     background-color: var(--bg-primary);
-    height: 50px;
+    height: inherit;
     width: 50%;
     display: flex;
     justify-content: center;
@@ -52,6 +55,11 @@ body {
   }
 
   .right-header {
-    /* background-color: var(--bg-secondary); */
+    gap: 50;
+
+    img {
+      height: inherit;
+      width: auto;
+    }
   }
 }
