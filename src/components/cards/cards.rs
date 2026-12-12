@@ -1,10 +1,11 @@
 use dioxus::prelude::*;
+static CSS: Asset = asset!("./cards.css");
 
 // To Do Inhalte dynamisch einfügen
 #[component]
 pub fn Cards() -> Element {
     rsx! {
-
+        document::Stylesheet { href: CSS }
         section {
             class: "card-row",
             // Testinhalte
@@ -20,7 +21,7 @@ pub fn Cards() -> Element {
                 div {
                     class: "text-container",
                     h3 {
-                        "Blade Runner 2099"
+                        "Blade Runner 2099 :smile:"
                     },
                     p { "Hier steht ein cooler Kurzbeschreibungstext" }
                 }

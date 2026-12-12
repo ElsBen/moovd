@@ -1,0 +1,39 @@
+ .card-row {
+    /* Flexbox verwenden */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+
+    background-color: var(--bg-surface);
+
+    padding: var(--spacing-s) var(--spacing-l);
+    margin-bottom: var(--spacing-m);
+
+    .card {
+      height: 300px;
+      width: fit-content;
+      color: var(--text-primary);
+      background-color: var(--bg-secondary);
+      border-radius: var(--border-primary);
+
+      padding: var(--spacing-xs);
+
+      .image-container {
+        height: 150px;
+        width: 200px;
+
+        .card-image {
+          height: 100%;
+          width: 100%;
+          object-fit: cover;
+          border-radius: var(--border-primary) var(--border-primary) 0 0;
+        }
+      }
+
+      .text-container {
+        max-width: 200px;
+        padding: var(--spacing-xs);
+        box-sizing: border-box;
+      }
+    }
+  }

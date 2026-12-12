@@ -1,0 +1,5 @@
+footer {
+  color: var(--text-secondary);
+  height: 100px;
+  background-color: var(--bg-primary);
+}

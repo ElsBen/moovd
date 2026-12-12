@@ -1,0 +1,32 @@
+.header-container {
+  height: 80px;
+  display: flex;
+
+  div {
+    color: var(--text-secondary);
+    background-color: var(--bg-primary);
+    height: inherit;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    p {
+      font-size: 32px;
+      font-weight: 900;
+    }
+  }
+
+  .left-header {
+    background-color: var(--bg-primary);
+  }
+
+  .right-header {
+    gap: 50;
+
+    img {
+      height: inherit;
+      width: auto;
+    }
+  }
+}

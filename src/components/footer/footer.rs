@@ -1,14 +1,31 @@
 use dioxus::prelude::*;
+static CSS: Asset = asset!("./footer.css");
 
 #[component]
 pub fn Footer() -> Element {
     rsx! {
-        footer { 
+        document::Stylesheet  { href: CSS }
+        footer {
             div {
                 class: "left-footer"
             },
             div {
-                class: "right-footer"
+                class: "right-footer",
+                ul {
+                    class: "footer-menu",
+                    li {
+                        a {
+                            href: "/",
+                            "Detailansicht"
+                        }
+                    },
+                    li {
+                        a {
+                            href: "/",
+                            "Übersicht"
+                        }
+                    }
+                }
             }
         }
     }
