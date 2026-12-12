@@ -1,2 +1,4 @@
+assets/** linguist-documentation=true
+assets/*.css linguist-generated=true
 
 *.css linguist-vendored
