@@ -1,32 +1,26 @@
+mod components;
+use components::cards::cards::Cards;
+use components::footer::footer::Footer;
+use components::header::header::Header;
+
 use dioxus::prelude::*;
-static CSS: Asset = asset!("../assets/main.css");
-static ICON: Asset = asset!("../assets/image.png");
+static CSS: Asset = asset!("assets/main.css");
 
 // #[component]
 fn main() {
-    dioxus::launch(app);
+    dioxus::launch(App);
 }
 
-// #[component]
-fn app() -> Element {
-   rsx! {
-    document::Stylesheet { href: CSS }
-    section {  
-        class: "header-container",
-        div { class: "left-header",
-            p {
-                "Moovd"
-            }
-        },
-        div {  
-            class: "right-header",
-            p {
-                "Anderer Inhalt"
-            },
-            img {
-                src: ICON
-            }
+#[component]
+pub fn App() -> Element {
+    rsx! {
+        document::Stylesheet { href: CSS }
+        Header {}
+
+        main {
+            Cards {}
         }
+
+        Footer {}
     }
-   }
 }

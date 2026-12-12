@@ -1,6 +1,13 @@
 :root {
+  /* Schriftarten */
+  --font-type:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+
+  /* Hintergrund */
   --bg-primary: #0f1115;
   --bg-secondary: #171a21;
+  --bg-surface: #171a21b4;
   --bg-hover: #1f232c;
 
   /* Text */
@@ -18,12 +25,19 @@
 
   /* Rahmen & Trennlinien */
   --border: #2a2e37;
+
+  /* Abstände */
+  --spacing-xs: 5px;
+  --spacing-s: 15px;
+  --spacing-m: 25px;
+  --spacing-l: 35px;
+
+  /* Radien */
+  --border-primary: 10px;
 }
 
 html {
-  font-family:
-    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
-    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  font-family: var(--font-type);
 }
 
 body {
@@ -36,7 +50,7 @@ body {
   display: flex;
 
   div {
-    color: var(--text-primary);
+    color: var(--text-secondary);
     background-color: var(--bg-primary);
     height: inherit;
     width: 50%;
@@ -51,7 +65,7 @@ body {
   }
 
   .left-header {
-    /* background-color: var(--bg-primary); */
+    background-color: var(--bg-primary);
   }
 
   .right-header {
@@ -62,4 +76,54 @@ body {
       width: auto;
     }
   }
+}
+
+main {
+  background-color: var(--bg-surface);
+  padding: var(--spacing-l) 0;
+
+  .card-row {
+    /* Flexbox verwenden */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+
+    background-color: var(--bg-surface);
+
+    padding: var(--spacing-s) var(--spacing-l);
+    margin-bottom: var(--spacing-m);
+
+    .card {
+      height: 300px;
+      width: fit-content;
+      color: var(--text-primary);
+      background-color: var(--bg-secondary);
+      border-radius: var(--border-primary);
+
+      padding: var(--spacing-xs);
+
+      .image-container {
+        height: 150px;
+        width: 200px;
+
+        .card-image {
+          height: 100%;
+          width: 100%;
+          object-fit: cover;
+          border-radius: var(--border-primary) var(--border-primary) 0 0;
+        }
+      }
+
+      .text-container {
+        max-width: 200px;
+        padding: var(--spacing-xs);
+        box-sizing: border-box;
+      }
+    }
+  }
+}
+
+footer {
+  height: 100px;
+  background-color: var(--bg-primary);
 }
