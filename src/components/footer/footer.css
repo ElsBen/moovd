@@ -2,4 +2,10 @@ footer {
   color: var(--text-secondary);
   height: 100px;
   background-color: var(--bg-primary);
+
+  ul, li {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
 }

@@ -49,3 +49,13 @@ main {
   background-color: var(--bg-surface);
   padding: var(--spacing-l) 0;
 }
+
+a {
+  text-decoration: none;
+  color: var(--text-secondary);
+
+  &:hover, &:active, &:focus-visible {
+    color: var(--accent-hover);
+    text-decoration: underline;
+  }
+}
