@@ -1,7 +1,7 @@
 .card-row {
   .container {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     gap: 1rem;
   }
 
@@ -17,11 +17,11 @@
     background-color: var(--bg-secondary);
     border-radius: var(--border-primary);
 
-    padding: var(--spacing-xs);
+    /* padding: var(--spacing-xs); */
 
     .image-container {
-      height: 150px;
-      width: 200px;
+      height: 170px;
+      width: 220px;
 
       .card-image {
         height: 100%;
@@ -33,7 +33,7 @@
 
     .text-container {
       max-width: 200px;
-      padding: var(--spacing-xs);
+      padding: var(--spacing-s);
       box-sizing: border-box;
     }
   }
