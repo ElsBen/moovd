@@ -1,6 +1,7 @@
 use dioxus::prelude::*;
 static CSS: Asset = asset!("./footer.css");
 
+// Anker-tag durch Link für internes Routing austauschen 
 #[component]
 pub fn Footer() -> Element {
     rsx! {
