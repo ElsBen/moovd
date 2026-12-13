@@ -8,17 +8,20 @@ pub fn Header() -> Element {
         document::Stylesheet { href: CSS }
         header {
             class: "header-container",
-            div { class: "left-header",
-                p {
-                    "Anderer Inhalt"
-                }
-            },
             div {
-                class: "right-header",
-                p {
-                    "Moovd"
+                class: "container",
+                div { class: "left-header",
+                    p {
+                        "Menü"
+                    }
                 },
-                img { src: ICON }
+                div {
+                    class: "right-header",
+                    p {
+                        "Moovd 🐄"
+                    },
+                    img { src: ICON }
+                }
             }
         }
     }
