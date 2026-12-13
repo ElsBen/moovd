@@ -50,6 +50,34 @@ main {
   padding: var(--spacing-l) 0;
 }
 
+/* Wrapper für responsives Verhalten */
+
+.container {
+  height: inherit;
+  margin-left: auto;
+  margin-right: auto;
+  padding-inline: clamp(1rem, 5vw, 2rem);
+}
+
+/* Enges Layout für Text */
+.container--narrow {
+  max-width: 720px;
+}
+
+/* Volle Breite */
+.container--full {
+  max-width: none;
+}
+
+/* Mit Grid-Inhalt */
+.container--grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: clamp(1rem, 3vw, 2rem);
+}
+
+/* Globale Link Stylings */
+
 a {
   text-decoration: none;
   color: var(--text-secondary);
