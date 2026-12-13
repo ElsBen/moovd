@@ -7,7 +7,7 @@
   /* Hintergrund */
   --bg-primary: #0f1115;
   --bg-secondary: #171a21;
-  --bg-surface: #171a21b4;
+  --bg-surface: #7fa0d42a;
   --bg-hover: #1f232c;
 
   /* Text */
@@ -46,7 +46,11 @@ body {
 }
 
 main {
-  background-color: var(--bg-surface);
+  /* background-color: var(--bg-surface); */
+  
+  background-image: url("./kuhflecken.jpg");
+  background-size: cover;
+  background-attachment: fixed;
   padding: var(--spacing-l) 0;
 }
 

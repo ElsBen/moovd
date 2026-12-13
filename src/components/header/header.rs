@@ -12,7 +12,7 @@ pub fn Header() -> Element {
                 class: "container",
                 div { class: "left-header",
                     p {
-                        "Anderer Inhalt"
+                        "Menü"
                     }
                 },
                 div {
