@@ -46,11 +46,6 @@ body {
 }
 
 main {
-  /* background-color: var(--bg-surface); */
-  
-  background-image: url("./kuhflecken.jpg");
-  background-size: cover;
-  background-attachment: fixed;
   padding: var(--spacing-l) 0;
 }
 
