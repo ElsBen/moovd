@@ -59,7 +59,7 @@ pub fn Cards() -> Element {
                     div {
                         class: "text-container",
                         h3 {
-                            "Per Anhalter durch die Galaxis"
+                            "Per Anhalter durch die Galaxis "
                         },
                         p { "Hier steht ein cooler Kurzbeschreibungstext" }
                     }
