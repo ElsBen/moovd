@@ -46,7 +46,7 @@ pub fn Header() -> Element {
                     p {
                         "Moovd 🐄"
                     },
-                    // img { src: ICON }
+                    // img { src: ICON } TO DO Hier Logo einfügen
                 }
             }
         }
