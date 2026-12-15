@@ -52,10 +52,12 @@
     padding: 0;
     position: absolute;
     top: 50px;
+    z-index: 30;
 
     li {
       padding: var(--spacing-s) var(--spacing-s);
       position: relative;
+
       &:hover,
       &:active,
       &:focus-visible {
