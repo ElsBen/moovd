@@ -25,4 +25,6 @@ To run for a different platform, use the `--platform platform` flag. E.g.
 dx serve --platform desktop
 ```
 
+### Bemerkung 
 
+Das Projekt hier kann als Template oder für Inspirationen verwendet werden. Evtl. spart uns das etwas Zeit in unserer Projektwoche, da hier erstellte Elemente mit verwendet werden können. Freu mich wenn ihr euch auch daran beteiligt und wir im vorraus etwas den Zeitdruck minimieren können.
