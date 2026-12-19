@@ -1,10 +1,15 @@
 .header-container {
   height: 80px;
-  background-color: var(--bg-primary);
-  position: relative;
+  width: 100%;
+  background-color: var(--bg-primary-transparent);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+  z-index: 30;
 
   .container {
     display: flex;
+    position: relative;
   }
 
   div.left-header,

@@ -1,9 +1,10 @@
 footer {
   color: var(--text-secondary);
   height: 100px;
-  background-color: var(--bg-primary);
-
-  ul, li {
+  background-color: var(--bg-primary-transparent);
+  backdrop-filter: blur(10px);
+  ul,
+  li {
     margin: 0;
     padding: 0;
     list-style: none;
