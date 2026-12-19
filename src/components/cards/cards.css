@@ -1,14 +1,14 @@
 .card-row {
-  .container {
+    background-color: var(--bg-surface);
+  
+    padding: var(--spacing-s) 0;
+    margin-bottom: var(--spacing-m);
+  
+    .container {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     gap: 1rem;
   }
-
-  background-color: var(--bg-surface);
-
-  padding: var(--spacing-s) 0;
-  margin-bottom: var(--spacing-m);
 
   .card {
     min-height: 300px;
@@ -27,17 +27,17 @@
     .image-container {
       height: 170px;
       width: 220px;
-      position: relative;
+      overflow: hidden;
+      /* position: relative; */
+      border-radius: var(--border-primary) var(--border-primary) 0 0;
       
       .card-image {
         height: 100%;
         width: 100%;
         object-fit: cover;
-        border-radius: var(--border-primary) var(--border-primary) 0 0;
-        position: absolute;
-        top: 0;
-        left: 0;
-        transition: all 0.2s ease-in-out;
+        transform: scale(1);
+        zoom: 1;
+        transition: transform 0.3s ease-in-out;
       }
     }
 
@@ -51,10 +51,7 @@
     &:active,
     &:focus-visible {
       .card-image {
-        height: 180px;
-        width: 230px;
-        border-radius: var(--border-primary);
-        left: -5px; 
+        transform: scale(1.2);
       }
 
       .text-container {
